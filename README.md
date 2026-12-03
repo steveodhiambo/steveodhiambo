@@ -1,7 +1,3 @@
-# 💫 About Me:
-Hi there! 👋 I’m Stephen Odhiambo, a passionate Fullstack Software Developer. I hold a Master’s degree in Computer Science from the University of Gothenburg, specializing in concurrent programming, High-Performance Computing, and Distributed Systems.<br><br>🚀 What I’m Working On:<br>I’m focusing on backend development, building scalable, efficient systems using Python 🐍 and Golang 🦫, while embracing microservices architecture and systems integration with third-party APIs.<br><br>🎯 What I’m Learning:<br>I’m diving deeper into Golang for performance optimization, exploring AWS ☁️ and Terraform for cloud infrastructure, and expanding my knowledge of microservices to create more robust and scalable services. I’m also sharpening my containerization skills with Docker 🐳 and following Agile practices for smooth, iterative development.<br><br>Feel free to explore my repositories to see what I'm building! ✨
-
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/stephen-odhiambo/) 
 
